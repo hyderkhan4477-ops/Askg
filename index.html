@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Go To Site</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  background:#000;
+  font-family:Arial, sans-serif;
+}
+
+/* PAGE 1 (image screen) */
+#page1{
+  position:fixed;
+  inset:0;
+  cursor:pointer;
+}
+#page1 img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+#go{
+  position:absolute;
+  bottom:30px;
+  width:100%;
+  text-align:center;
+  color:#fff;
+  font-size:26px;
+}
+
+/* PAGE 2 (ads/links) */
+#page2{
+  display:none;
+}
+.ad{
+  height:30vh;
+}
+iframe{
+  width:100%;
+  height:100%;
+  border:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1">
+  <img src="https://files.catbox.moe/agyhxo.jpg">
+  <div id="go">GO TO SITE</div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2">
+
+  <div class="ad"><iframe src="https://sandracismaboveaverage.com/wa8er380y?key=74d30733ed09bffe97eb951008eddc7e"></iframe></div>
+  <div class="ad"><iframe src="https://sandracismaboveaverage.com/t7f3ubxb?key=c9b5c7024ad355e42b38e8a934a0f9bc"></iframe></div>
+  <div class="ad"><iframe src="https://sandracismaboveaverage.com/vg032xha1r?key=7209e14b51625319747d30ccb084df4a"></iframe></div>
+  <div class="ad"><iframe src="https://sandracismaboveaverage.com/n3ubhecgb?key=b8434740eb1c7028a5e5412dd51b6bf1"></iframe></div>
+
+</div>
+
+<script>
+  document.getElementById("page1").onclick = function(){
+    this.style.display = "none";
+    document.getElementById("page2").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
